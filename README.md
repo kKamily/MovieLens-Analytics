@@ -17,22 +17,6 @@
 
 ---
 
-## Структура репозитория
-
-```
-├── src/
-│   ├── movielens_analysis.py     # Основной модуль с классами
-│   ├── movielens_report.ipynb    # Аналитический отчёт
-│   ├── class_test.py             # PyTest-тесты для всех классов
-│   └── ml-latest-small/          # Датасет MovieLens
-│       ├── movies.csv
-│       ├── ratings.csv
-│       ├── tags.csv
-│       └── links.csv
-├── code-samples/                 # Примеры кода от организаторов
-└── README.md
-```
-
 ---
 
 ## Архитектура модуля
